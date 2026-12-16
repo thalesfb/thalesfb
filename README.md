@@ -95,8 +95,7 @@ Persistence of Vision (POV) display implemented in C++ for a Digital Systems cou
 
 ## 🎓 Learning & Certifications
 
-- AWS Academy Cloud Architecting (ongoing)  
-- CCNA: Introduction to Networks (ongoing)  
+- AWS Academy Graduate – Cloud Foundations    
 - Red Hat Enterprise Linux Automation with Ansible (RH294)  
 - Red Hat OpenShift Development I – DO188 (Containers with Podman)  
 - Product Manager – KICKOFF, Project Management Institute  
