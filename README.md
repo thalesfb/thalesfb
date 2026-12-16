@@ -9,10 +9,7 @@ Founder of **OPTIMIZR**, a technology consultancy focused on software developmen
 🎓 **BSc in Computer Science** — Instituto Federal Catarinense (IFC)  
 Academic requirements completed · Degree conferral expected in March 2027
 
-📍 Videira, Santa Catarina, Brazil
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://thalesfb.curriculum.optimizr.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Thales%20Ferreira-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalesfb)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:thalesfb15@gmail.com)
 
 ---
@@ -119,8 +116,6 @@ A multilingual professional portfolio with structured résumé data, responsive 
 
 **Technologies:** `Astro` `Tailwind CSS` `JavaScript` `Vitest` `GitHub Actions`
 
-[Visit the live portfolio](https://thalesfb.curriculum.optimizr.site)
-
 ### [Library — Management System](https://github.com/thalesfb/library)
 
 A backend application for managing books, authors, users, and loans, with relational persistence and validation.
@@ -221,13 +216,3 @@ Additional courses and training through Alura.
 - **Portuguese** — Native
 - **English** — Intermediate
 - **Spanish** — Intermediate
-
----
-
-## 🤝 Connect With Me
-
-I'm interested in opportunities involving software engineering, data engineering, business intelligence, and automation.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalesfb)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://thalesfb.curriculum.optimizr.site)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:thalesfb15@gmail.com)
