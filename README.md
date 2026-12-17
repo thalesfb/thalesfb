@@ -92,56 +92,6 @@ My work connects software engineering, data, and automation to solve operational
 
 ---
 
-## 📌 Featured Projects
-
-### [HADA — Doctoral Platform](https://github.com/thalesfb/hada-platform)
-
-An experimental platform for AI development and evaluation, with a focus on governance, traceability, and reproducible workflows.
-
-The current repository includes a mock API and frontend for a synthetic evaluation environment.
-
-**Technologies:** `Python` `FastAPI` `React` `TypeScript`
-
-### [CCW — Computer Science Undergraduate Thesis](https://github.com/thalesfb/ccw)
-
-A systematic literature review and technical specification of a prototype designed to support teachers in interpreting mathematics learning.
-
-The project includes Python-based research automation, literature screening, reproducible reports, and academic documentation.
-
-**Technologies:** `Python` `Data Analysis` `CLI` `LaTeX` `PRISMA`
-
-### [Curriculum — Professional Portfolio](https://github.com/thalesfb/curriculum)
-
-A multilingual professional portfolio with structured résumé data, responsive design, automated testing, and CI/CD workflows.
-
-**Technologies:** `Astro` `Tailwind CSS` `JavaScript` `Vitest` `GitHub Actions`
-
-### [Library — Management System](https://github.com/thalesfb/library)
-
-A backend application for managing books, authors, users, and loans, with relational persistence and validation.
-
-**Technologies:** `Java` `Spring Boot` `JPA` `Hibernate` `MySQL`
-
-### [Machine Learning — ML & DL Experiments](https://github.com/thalesfb/machine_learning)
-
-A collection of machine learning and deep learning experiments covering data preparation, model training, and evaluation.
-
-**Technologies:** `Python` `Jupyter` `scikit-learn` `TensorFlow`
-
-### [DevWeb — Web Development](https://github.com/thalesfb/DevWeb)
-
-Web development projects and exercises, including backend applications, APIs, and database integration.
-
-**Technologies:** `Python` `Flask` `PostgreSQL` `JavaScript`
-
-### [Infra Web — Infrastructure and Web Services](https://github.com/thalesfb/infra_web)
-
-Academic work involving infrastructure configuration, web services, and automation.
-
-**Technologies:** `Shell` `Linux` `NGINX` `Docker`
-
----
-
 ## 💼 Professional Experience
 
 ### OPTIMIZR — Founder
@@ -172,9 +122,6 @@ Work included system integration, dashboards, data processing, and web applicati
 
 **Bachelor's Degree in Computer Science**  
 Instituto Federal Catarinense (IFC) — Campus Videira
-
-Academic requirements completed.  
-Degree conferral expected in March 2027.
 
 ---
 
