@@ -150,6 +150,10 @@ Instituto Federal Catarinense (IFC) — Campus Videira
 
 - PMI KICKOFF — Project Management
 
+### University Extension
+
+- **Integração Indústria - IFC** — Instituto Federal Catarinense (IFC), 70 h, March–December 2026. Extension project connecting theoretical and practical knowledge with industrial innovation and process optimization.
+
 ### Continuing Education
 
 Additional courses and training through Alura.
